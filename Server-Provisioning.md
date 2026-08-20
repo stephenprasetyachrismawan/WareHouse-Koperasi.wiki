@@ -46,9 +46,8 @@ sudo chmod 750 /srv/warehouse-koperasi/deploy
 
 Lalu, sebagai user `deploy`, salin `deploy/compose.yaml`, `deploy/deploy-development.sh`, dan `deploy/rollback-development.sh` dari repo ini ke `/srv/warehouse-koperasi/deploy/`, dan buat `.env` di lokasi yang sama berisi isian nyata dari `.env.docker.example` (lihat [Getting Started § Opsi B](Getting-Started#opsi-b--dengan-docker) untuk daftar variabelnya — **`APP_KEY`, `REVERB_APP_SECRET`, `GOOGLE_CLIENT_SECRET` di sini harus nilai production/development sungguhan, bukan placeholder**, dan file ini tidak pernah masuk Git).
 
-:::warning Jebakan volume Docker
-Docker menyimpan SQLite di named volume `warehouse-koperasi-sqlite`, mount ke `storage/database` (bukan `database/` — direktori itu sudah berisi file migrasi bawaan image, kalau volume di-mount langsung ke situ akan menimpanya). Volume baru yang dibuat Docker root directory-nya sendiri juga harus di-`chown` ke user yang menjalankan `php-fpm` di dalam container, atau SQLite akan gagal menulis (`readonly database`) — bukan cukup `chown` filenya saja.
-:::
+> [!WARNING] Jebakan volume Docker
+> Docker menyimpan SQLite di named volume `warehouse-koperasi-sqlite`, mount ke `storage/database` (bukan `database/` — direktori itu sudah berisi file migrasi bawaan image, kalau volume di-mount langsung ke situ akan menimpanya). Volume baru yang dibuat Docker root directory-nya sendiri juga harus di-`chown` ke user yang menjalankan `php-fpm` di dalam container, atau SQLite akan gagal menulis (`readonly database`) — bukan cukup `chown` filenya saja.
 
 ## 4. Cloudflare Tunnel (`cloudflared`)
 

@@ -194,9 +194,8 @@ APP_IMAGE=warehouse-koperasi-app WEB_IMAGE=warehouse-koperasi-web \
 
 Buka **http://localhost:8000**.
 
-:::note
-`deploy/compose.yaml` mem-publish port `8000` (web) dan `8080` (Reverb) hanya ke `127.0.0.1` — sesuai desainnya untuk di belakang reverse proxy di VPS. Untuk akses dari mesin lain di jaringan lokal Anda, ubah binding port di compose file (jangan commit perubahan itu).
-:::
+> [!NOTE]
+> `deploy/compose.yaml` mem-publish port `8000` (web) dan `8080` (Reverb) hanya ke `127.0.0.1` — sesuai desainnya untuk di belakang reverse proxy di VPS. Untuk akses dari mesin lain di jaringan lokal Anda, ubah binding port di compose file (jangan commit perubahan itu).
 
 ### Jangan bingung dengan `deploy-development.sh`
 

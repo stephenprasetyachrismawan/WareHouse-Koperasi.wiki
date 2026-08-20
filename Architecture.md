@@ -2,9 +2,8 @@
 
 Ringkasan arsitektur teknis WareHouse Koperasi. Sumber otoritatif penuh: `ARCHITECTURE.md` di root repo — halaman ini meringkas isinya dengan bahasa yang lebih mudah diikuti, dan **menandai eksplisit mana yang target desain vs. yang sudah benar-benar berjalan**.
 
-:::warning Dokumen desain vs. kenyataan
-`ARCHITECTURE.md` dan `SECURITY-RULES.md` bersifat **normatif** — cetak biru bagaimana sistem seharusnya dibangun. Sebagian sudah 100% berjalan (tenancy, stock ledger, state machine, struktur kode), sebagian masih **target** yang belum sepenuhnya terverifikasi jalan (PostgreSQL/Redis di runtime, MFA wajib untuk semua akun, flow undangan email, ML). Setiap bagian di bawah ditandai statusnya.
-:::
+> [!WARNING] Dokumen desain vs. kenyataan
+> `ARCHITECTURE.md` dan `SECURITY-RULES.md` bersifat **normatif** — cetak biru bagaimana sistem seharusnya dibangun. Sebagian sudah 100% berjalan (tenancy, stock ledger, state machine, struktur kode), sebagian masih **target** yang belum sepenuhnya terverifikasi jalan (PostgreSQL/Redis di runtime, MFA wajib untuk semua akun, flow undangan email, ML). Setiap bagian di bawah ditandai statusnya.
 
 ## Modular monolith
 

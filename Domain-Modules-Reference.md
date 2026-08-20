@@ -2,9 +2,8 @@
 
 Peta praktis: untuk tiap modul bisnis, di mana kode nyatanya berada. Untuk konsep/desain di baliknya, lihat [Architecture](Architecture); untuk cara pakai fiturnya sebagai end user, lihat [situs dokumentasi publik](https://stephenprasetyachrismawan.github.io/WareHouse-Koperasi/docs/panduan-pengguna/pendahuluan).
 
-:::note
-Path di bawah adalah yang sudah dikonfirmasi ada di kode saat wiki ini ditulis. Kalau ada yang meleset karena kode sudah berubah, `app/Enums/`, `app/Livewire/`, dan `app/Actions/` tetap tempat pertama untuk dicek ulang.
-:::
+> [!NOTE]
+> Path di bawah adalah yang sudah dikonfirmasi ada di kode saat wiki ini ditulis. Kalau ada yang meleset karena kode sudah berubah, `app/Enums/`, `app/Livewire/`, dan `app/Actions/` tetap tempat pertama untuk dicek ulang.
 
 ## Inventory (Katalog & Stok)
 

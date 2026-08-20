@@ -2,9 +2,8 @@
 
 Ringkasan `SECURITY-RULES.md` (629 baris, normatif — pakai bahasa WAJIB/DILARANG/SEHARUSNYA/BOLEH dengan level kewajiban nyata). Halaman ini menyaring bagian yang paling sering relevan untuk kerja sehari-hari; untuk kepatuhan penuh (audit, incident response, checklist pre-production), baca dokumen aslinya.
 
-:::warning
-Kebutuhan bisnis **tidak pernah** jadi alasan melewati kontrol keamanan tanpa persetujuan risiko tertulis.
-:::
+> [!WARNING]
+> Kebutuhan bisnis **tidak pernah** jadi alasan melewati kontrol keamanan tanpa persetujuan risiko tertulis.
 
 ## Autentikasi
 
